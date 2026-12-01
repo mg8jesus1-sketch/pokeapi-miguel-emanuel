@@ -1,7 +1,7 @@
-// Ruta: app/src/main/java/com/example/poketrainer/data/remote/PokeApiService.kt
-package com.example.poketrainer.data.remote
+// Ruta: app/src/main/java/com/example/pokeapi/data/remote/PokeApiService.kt
+package com.example.pokeapi.data.remote
 
-import com.example.poketrainer.data.remote.dto.*
+import com.example.pokeapi.data.remote.dto.*
 import retrofit2.http.Body
 import retrofit2.http.DELETE
 import retrofit2.http.GET

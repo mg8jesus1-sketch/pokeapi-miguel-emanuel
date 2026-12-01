@@ -1,5 +1,5 @@
-// Ruta: app/src/main/java/com/example/poketrainer/data/remote/dto/Responses.kt
-package com.example.poketrainer.data.remote.dto
+// Ruta: app/src/main/java/com/example/pokeapi/data/remote/dto/Responses.kt
+package com.example.pokeapi.data.remote.dto
 
 import com.google.gson.annotations.SerializedName
 
