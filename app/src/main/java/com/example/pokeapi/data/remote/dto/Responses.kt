@@ -1,26 +1,26 @@
 // Ruta: app/src/main/java/com/example/pokeapi/data/remote/dto/Responses.kt
 package com.example.pokeapi.data.remote.dto
 
-import com.google.gson.annotations.SerializedName
+// Los nombres de las propiedades son IGUALES a los de la API (sin @SerializedName)
 
 data class TrainerDto(
     val id: Int,
     val name: String,
     val email: String,
     val region: String,
-    @SerializedName("pokemon_count") val pokemonCount: Int? = null,
+    val pokemon_count: Int? = null,
     val pokemon: List<PokemonDto>? = null,
-    @SerializedName("created_at") val createdAt: String? = null,
+    val created_at: String? = null,
 )
 
 data class PokemonDto(
     val id: Int,
-    @SerializedName("user_id") val userId: Int,
+    val user_id: Int,
     val nombre: String,
     val tipo: String, // ejemplo: "grass,poison"
     val nivel: Int,
-    @SerializedName("sprite_url") val spriteUrl: String?,
-    @SerializedName("created_at") val createdAt: String? = null,
+    val sprite_url: String?,
+    val created_at: String? = null,
     val trainer: TrainerDto? = null, // solo viene en GET pokemons/{id}
 ) {
     // Separa "grass,poison" en una lista: ["grass", "poison"]
@@ -30,8 +30,8 @@ data class PokemonDto(
 
 data class AuthResponse(
     val trainer: TrainerDto,
-    @SerializedName("access_token") val accessToken: String,
-    @SerializedName("token_type") val tokenType: String,
+    val access_token: String,
+    val token_type: String,
 )
 
 data class DataResponse<T>(val data: T)
@@ -39,8 +39,8 @@ data class DataResponse<T>(val data: T)
 data class PageResponse<T>(val data: List<T>, val meta: PageMeta)
 
 data class PageMeta(
-    @SerializedName("current_page") val currentPage: Int,
-    @SerializedName("last_page") val lastPage: Int,
+    val current_page: Int,
+    val last_page: Int,
     val total: Int,
 )
 

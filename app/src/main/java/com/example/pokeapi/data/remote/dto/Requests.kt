@@ -1,21 +1,21 @@
 // Ruta: app/src/main/java/com/example/pokeapi/data/remote/dto/Requests.kt
 package com.example.pokeapi.data.remote.dto
 
-import com.google.gson.annotations.SerializedName
+// Los nombres de las propiedades son IGUALES a los de la API (sin @SerializedName)
 
 data class LoginRequest(
     val email: String,
     val password: String,
-    @SerializedName("device_name") val deviceName: String = "android",
+    val device_name: String = "android",
 )
 
 data class RegisterRequest(
     val name: String,
     val email: String,
     val password: String,
-    @SerializedName("password_confirmation") val passwordConfirmation: String,
+    val password_confirmation: String,
     val region: String = "Kanto",
-    @SerializedName("device_name") val deviceName: String = "android",
+    val device_name: String = "android",
 )
 
 // En PATCH, Gson no envía los campos null: solo viaja lo que cambió.
