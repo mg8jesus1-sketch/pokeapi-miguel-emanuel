@@ -18,7 +18,6 @@ data class RegisterRequest(
     val device_name: String = "android",
 )
 
-// En PATCH, Gson no envía los campos null: solo viaja lo que cambió.
 data class UpdateTrainerRequest(
     val name: String? = null,
     val email: String? = null,
